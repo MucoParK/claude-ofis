@@ -24,7 +24,7 @@ test('müdür ve çalışan panelde görünür', async ($, on) => {
     const ui = await $.ui.mount({ ...PANE, surface })
     expect((await ui.find({ type: 'Text', text: /Müdür/ }))?.text).toContain('Müdür (Claude)')
     expect((await ui.find({ type: 'Text', text: /Çalışan 1/ }))?.text).toContain('Notaları ara')
-    if (surface !== 'terminal') expect(await ui.find({ type: 'Svg' })).toBeTruthy()
+    if (surface !== 'terminal') expect((await ui.find({ type: 'Svg' }))?.props).toMatchObject({ width: 480, height: 288 })
     await ui.unmount()
   }
 })

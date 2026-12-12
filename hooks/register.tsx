@@ -2,7 +2,7 @@ import { atom, read, update } from 'claude-code'
 import type { Register } from 'claude-code'
 
 import type { Act, Desk, Office } from '../types'
-import { officeSvg } from './office'
+import { officeSvg, SCENE_HEIGHT, SCENE_WIDTH } from './office'
 
 const PANE = 'ofis'
 const EMPTY: Office = { boss: { act: 'idle', label: 'Masasında bekliyor' }, desks: [], log: [], hired: 0 }
@@ -157,7 +157,7 @@ export const register: Register = on => {
     const { Box, Text, Svg } = $.ui.resolve(e)
     return (
       <Box flexDirection="column" gap={1}>
-        <Svg source={officeSvg(o)} alt={rows.join('. ')} isInteractive />
+        <Svg source={officeSvg(o)} width={SCENE_WIDTH} height={SCENE_HEIGHT} alt={rows.join('. ')} isInteractive />
         <Box flexDirection="column">
           {rows.map(t => (
             <Text bold={t.startsWith(ACT_ICON[o.boss.act] + ' Müdür')}>{t}</Text>

@@ -2,6 +2,9 @@
 // Animasyonlar SMIL ile (betik yok): klavyede yazan eller, göz kırpma, düşünce baloncuğu, kahve buharı.
 import type { Act, Office } from '../types'
 
+export const SCENE_WIDTH = 480
+export const SCENE_HEIGHT = 288
+
 const W = 160
 const H = 96
 
@@ -174,5 +177,5 @@ export function officeSvg(o: Office) {
     const d = desks[i]
     body += station(x, y, d ? (LOOKS[(d.no - 1) % LOOKS.length] ?? BOSS) : null, d ? d.act : 'idle', i + 1)
   })
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="480" height="288" shape-rendering="crispEdges" style="image-rendering:pixelated;max-width:100%;height:auto">${body}</svg>`
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${SCENE_WIDTH}" height="${SCENE_HEIGHT}" shape-rendering="crispEdges" style="display:block;image-rendering:pixelated;max-width:100vw;max-height:100vh">${body}</svg>`
 }
