@@ -1,6 +1,14 @@
 # Ofis
 
-Claude Code için piksel çizimli bir ofis paneli. Claude çalışırken sohbetin yanında küçük bir ofis sahnesi açılır: gözlüklü müdür (Claude) masasında dosya okur, yazar, internette arar ya da düşünür. Claude yan ajan başlattığında boş masalara yeni çalışanlar oturur, işlerini bitirince sevinip ofisten ayrılır. Çizimin altında kimin ne yaptığı Türkçe yazılır ve saatli kısa bir günlük tutulur.
+Claude Code için piksel çizimli, canlı bir ofis paneli. Claude çalışırken sohbetin yanında küçük bir ofis açılır ve içeride olan biteni izlersiniz:
+
+- **Müdür (Claude)** masasında okur, yazar, arar, düşünür. İş bitince kutlar, boşta kalınca kahve almaya gider.
+- **Çalışanlar** (yan ajanlar) kapıdan girip masalarına yürür. İşleri bitince dosyayı müdüre bırakıp çıkarlar. Altı masa vardır, fazlası sırada bekler.
+- **Tahta** şu anki işi, süreyi, biten iş, ekip ve hata sayısını gösterir.
+- **Oda** saate göre değişir: sabah, gün, akşam, gece. Gece dolu masaların lambası yanar. Ofis boşken kedi uyur.
+- **Hata** olunca ekran kırmızı yanar.
+
+Çizimin altındaki listede bir kişiye basınca görevi ve son adımları açılır.
 
 ## Kurulum
 
