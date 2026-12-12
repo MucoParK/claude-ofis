@@ -1,0 +1,5 @@
+{
+  "name": "claude-ofis",
+  "owner": { "name": "MucoParK" },
+  "plugins": [{ "name": "ofis", "source": "./" }]
+}

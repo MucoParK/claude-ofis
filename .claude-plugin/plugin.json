@@ -1,0 +1,1 @@
+{ "name": "ofis", "version": "0.1.0", "description": "Claude'un çalışmasını piksel çizimli bir ofis sahnesi olarak canlı gösteren panel", "types": "./types/index.d.ts" }
